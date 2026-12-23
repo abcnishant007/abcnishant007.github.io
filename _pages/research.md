@@ -29,13 +29,14 @@ I plan to focus on transport research that remains useful beyond isolated case s
 
 Global Collaborators
 ======
-I maintain an active collaboration network globally across transport AI, simulation, mobility data, and infrastructure resilience. The figure below shows the current affiliations of my most recent collaborators.
+I maintain an active collaboration network globally across transport AI, simulation, mobility data, and infrastructure resilience. The figure below shows the affiliations of my current and past collaborators.
 
-<div style="max-width: 720px; margin: 1rem 0;">
-  <iframe
-    src="https://jade-staci-98.tiiny.site/"
-    title="Global collaborators map"
+<figure style="max-width: 720px; margin: 1rem 0;">
+  <img
+    src="/images/collaborator-map.png"
+    alt="World map of current collaborators in North America, Europe, Israel, South Korea, Singapore and New Zealand, and past collaborators in the eastern United States and India"
     loading="lazy"
-    style="width: 100%; height: 360px; border: 1px solid #d6d6d6; border-radius: 8px;"
-  ></iframe>
-</div>
+    style="width: 100%; height: auto; border: 1px solid #d6d6d6; border-radius: 8px;"
+  >
+  <figcaption>Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</figcaption>
+</figure>
